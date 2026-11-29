@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Cloud Service Catalog</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+            color: #1e293b;
+        }
+
+        header {
+            background-color: #102a43;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        header p {
+            font-size: 16px;
+            color: #cbd5e1;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 50px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .student {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+
+        .student h2 {
+            color: #102a43;
+            margin-bottom: 12px;
+        }
+
+        .description {
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .services {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .services a {
+            background-color: #176b87;
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .services a:hover {
+            background-color: #102a43;
+        }
+
+        footer {
+            background-color: #102a43;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Enterprise Cloud Service Catalog</h1>
+        <p>Explore Cloud Services and System Information</p>
+    </header>
+
+    <div class="container">
+
+        <div class="student">
+            <h2>Student Details</h2>
+            <p><strong>Name:</strong> Anjana</p>
+            <p><strong>Roll Number:</strong> 2648011</p>
+            <p><strong>Department:</strong> Statistics and Data Science</p>
+        </div>
+
+        <h2>Welcome to the Cloud Service Catalog</h2>
+
+        <p class="description">
+            This application provides information about different
+            cloud services and their pricing models. It also allows
+            users to check the current system status through
+            simple API endpoints.
+        </p>
+
+        <div class="services">
+            <a href="/api/services">View Cloud Services</a>
+
+            <a href="/api/status">Check System Status</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Cloud Computing PaaS Project | Node.js and Express</p>
+        <p>Developed by Anjana</p>
+    </footer>
+
+</body>
+</html>
