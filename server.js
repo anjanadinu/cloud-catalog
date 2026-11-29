@@ -5,6 +5,9 @@ const app = express();
 
 // Serve the public folder
 app.use(express.static('public'));
+app.get('/', (req, res) => {
+    res.redirect('/index.html');
+});
 
 // API route to display cloud services
 app.get('/api/services', (req, res) => {
